@@ -1,10 +1,18 @@
 ### _Feed_
-Apos o logar no aplicativo temos a tela de feed com as noticias.
+Apos o logar no aplicativo temos a tela de feed com os boletins.
 
-![Tela boletins@2x](https://user-images.githubusercontent.com/35871639/68410042-da5c5e80-0166-11ea-9ac0-b2199841c63b.png)
+
+![feed](https://user-images.githubusercontent.com/35871639/68418400-ebad6700-0176-11ea-8400-a8252c151377.png)
+
 
 Com as opções de:
- * Expandir a noticia
- * Dar like na noticia
- * Abrir perfil do usuário
- * 
+ 1. Expande o boletim;
+ 2. Da like no boletim;
+ 3. Abre o portal de notícias;
+ 4. Busca por um boletim especifico;
+ 5. Abre o perfil do usuário;
+ 6. Volta para tela de boletins;
+ 7. Abre a pagina com os portais favoritos do usuário.
+
+
+
