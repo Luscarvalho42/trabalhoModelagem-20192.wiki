@@ -7,7 +7,7 @@ Apos o logar no aplicativo temos a tela de feed com os boletins.
 
 Com as opções de:
  1. Expande o boletim;
- 2. Da like no boletim;
+ 2. Mostra a quantidade de likes no boletim;
  3. Abre o portal de notícias;
  4. Busca por um boletim especifico;
  5. Abre o perfil do usuário;
