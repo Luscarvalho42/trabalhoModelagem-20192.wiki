@@ -12,7 +12,7 @@ Com as opções de:
  4. Busca por um boletim especifico;
  5. Abre o perfil do usuário;
  6. Volta para tela de boletins;
- 7. Abre a pagina com os portais favoritos do usuário.
+ 7. Mostra as incrições.
 
 
 
