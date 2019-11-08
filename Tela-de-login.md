@@ -5,7 +5,9 @@ Nessa tela temos as informações do perfil do usuário.
 
 Com duas opções para alterar dados:
  * Mudar email;
- * Mudar senha.
+ * Mudar senha;
+ * Muda nome.
+
 
 ### _Mudar Email_
 Apos alteração do email o app mostrara essa tela de confirmação e o usuário será redirecionado de volta ao seu perfil:
