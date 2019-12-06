@@ -3,6 +3,7 @@
 Ao clicar no boletim abrira uma tela com a notícia inteira com as opções:
  * Like no boletim;
  * Comentário na postagem;
- * E seguir o portal que publicou a postagem.
+ * Seguir o portal que publicou a postagem;
+ * E apagar comentario feito por você.
 
-![Boletim – like@2x](https://user-images.githubusercontent.com/35871639/68445754-89c22100-01b9-11ea-82dd-b11be4c32cc7.png)
+![Captura de Tela 2019-12-06 às 17 10 47](https://user-images.githubusercontent.com/35871639/70353169-920a8c00-184b-11ea-8da5-95249df58cfa.png)
