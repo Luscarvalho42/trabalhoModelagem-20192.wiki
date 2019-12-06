@@ -1,7 +1,7 @@
 ### _PERFIL_
 Nessa tela temos as informações do perfil do usuário.
 
-![Perfil@2x](https://user-images.githubusercontent.com/35871639/68443745-a5c2c400-01b3-11ea-8f1b-f3fc8c90901f.png)
+![Captura de Tela 2019-12-06 às 17 05 36](https://user-images.githubusercontent.com/35871639/70353424-13fab500-184c-11ea-8745-da6a5b9dc1f1.png)
 
 Com duas opções para alterar dados:
  * Mudar email;
@@ -10,11 +10,12 @@ Com duas opções para alterar dados:
 
 
 ### _Mudar Email_
-Apos alteração do email o app mostrara essa tela de confirmação e o usuário será redirecionado de volta ao seu perfil:
+Caso seja necessário o usuario pode alterar o seu email. 
 
-![te](https://user-images.githubusercontent.com/35871639/68444145-c50e2100-01b4-11ea-97ba-a341dfe74872.png)
+![Captura de Tela 2019-12-06 às 17 05 50](https://user-images.githubusercontent.com/35871639/70353433-16f5a580-184c-11ea-8a06-2bc156206dd5.png)
 
 ### _Mudar Senha_
-Apos alteração do senha o app mostrara essa tela de confirmação e o usuário será redirecionado de volta ao seu perfil:
+Caso seja necessário o usuario pode alterar a sua senha. 
 
-![Cadastro - Tela Final – 3@2x](https://user-images.githubusercontent.com/35871639/68444595-0fdc6880-01b6-11ea-9c5f-c4347041af7b.png)
+![Captura de Tela 2019-12-06 às 17 17 32](https://user-images.githubusercontent.com/35871639/70353692-b9158d80-184c-11ea-8327-3f996ee7c6eb.png)
+
