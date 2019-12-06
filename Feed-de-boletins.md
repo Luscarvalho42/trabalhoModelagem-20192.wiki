@@ -2,8 +2,7 @@
 Apos o logar no aplicativo temos a tela de feed com os boletins.
 
 
-![feed](https://user-images.githubusercontent.com/35871639/68418400-ebad6700-0176-11ea-8400-a8252c151377.png)
-
+![boletim](https://user-images.githubusercontent.com/35871639/70354356-165e0e80-184e-11ea-9915-cfdb908b1461.png)
 
 Com as opções de:
  1. Expande o boletim;
